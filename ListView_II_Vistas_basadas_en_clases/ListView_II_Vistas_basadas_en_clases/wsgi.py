@@ -11,6 +11,6 @@ import os
 
 from django.core.wsgi import get_wsgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'ListView_II_Vistas_basadas_en_clases.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Sobreescritura_del_metodo_dispatch.settings')
 
 application = get_wsgi_application()
