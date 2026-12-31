@@ -66,11 +66,6 @@ class HelloapiView(APIView):
 
         return Response({'method': 'PATCH'})
 
-    def put(self, request, pk=None):
-        """ Maneja actualizacion parcial de un objeto """
-
-        return Response({'method': 'PUT'})
-
     def delete(self, request, pk=None):
         """ Borrar un Objeto """
 

@@ -28,7 +28,7 @@ class UserPerfilSerializer(serializers.ModelSerializer):
     def create(self, validated_data):
         """Crear y retornar nuevo usuario"""
 
-        user = models.UserProfile.objects.create_superuser(
+        user = models.UserProfile.objects.create_user(
             email=validated_data['email'],
             name=validated_data['name'],
             password=validated_data['password']

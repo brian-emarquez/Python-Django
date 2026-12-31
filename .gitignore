@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales
+env/
+venv/
+.venv/
+One_Proyecto/horus/app1/
+
+# Variables de entorno y secretos
+.env
+
+# Django
+*.log
+*.sqlite3
+/*/staticfiles/
+
+# IDE / sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,5 +1,7 @@
 # Plantillas II
 
+import os
+from django.conf import settings
 from django.http import HttpResponse
 import datetime
 from django.template import Template, Context
@@ -20,7 +22,7 @@ def saludo (request): # primera vista
     #apellido= "Marquez"
     ahora=datetime.datetime.now()
 
-    doc_externo=open("C:/Users/brian/Documents/Python-Django/PlantillasII/template/myTemplate.html")
+    doc_externo=open(os.path.join(settings.BASE_DIR, 'template', 'myTemplate.html'), encoding='utf-8')
     plt = Template(doc_externo.read())
     
     doc_externo.close()
@@ -49,7 +51,7 @@ def dameFecha(request):
     Fecha y Hora Actuales: %s
 
     </h2>
-    </boddy>
+    </body>
     </html>""" % fecha_actual
 
     return HttpResponse(documento)

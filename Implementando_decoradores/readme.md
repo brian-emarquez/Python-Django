@@ -1,4 +1,4 @@
-### Implementacion de Decoradores
+### Implementación de Decoradores
 
 _Documentacion_
 

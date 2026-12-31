@@ -1,4 +1,4 @@
-from config.wsgi import *
+from Sobreescritura_del_metodo_dispatch.wsgi import *
 from core.erp.models import *
 
 data = ['Leche y derivados', 'Carnes, pescados y huevos', 'Patatas, legumbres, frutos secos',

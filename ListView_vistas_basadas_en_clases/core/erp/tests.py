@@ -1,4 +1,4 @@
-from config.wsgi import *
+from ListView_vistas_basadas_en_clases.wsgi import *
 from core.erp.models import *
 
 # LISTAR

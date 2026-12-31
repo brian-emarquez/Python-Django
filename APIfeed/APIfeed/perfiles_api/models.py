@@ -54,7 +54,7 @@ class UserProfile(AbstractBaseUser, PermissionsMixin):
         return self.name
     
     """Obtener cadena de representando nestro usuario"""
-    def ___str__(self):
+    def __str__(self):
         return self.email
     
     

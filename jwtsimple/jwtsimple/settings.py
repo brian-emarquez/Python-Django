@@ -128,8 +128,6 @@ AUTH_PASSWORD_VALIDATORS = [
 
 # Rest Framework validation
 REST_FRAMEWORK = {
-    'EXCEPTION_HANDLER':
-        'jwtsimple.custom_exception_handler.custom_exception_handler',
     'DEFAULT_PERMISSION_CLASSES': [
         'rest_framework.permissions.IsAuthenticated',
     ],

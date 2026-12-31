@@ -1,6 +1,6 @@
 ## ViewSets
 
-Usamos funciones de opeadores de modelo <br>
+Usamos funciones de operaciones de modelo <br>
 
 ```python
 def list()
@@ -13,7 +13,7 @@ def destroy()
 
 - se encargan de la logica comun
 - bueno para operaciones estandar
-- Forma mas rapida de hacer interdas con bd
+- Forma mas rapida de hacer interfaces con bd
 
 *Cuando Usamos Viewsets*
 
@@ -27,4 +27,3 @@ _Requerimientos_
 ```python
 from rest_framework import viewsets
 ```
-

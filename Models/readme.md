@@ -1,3 +1,3 @@
-## Data Base Config
+## Models
 
 ![django](./images/db.png)

@@ -34,12 +34,9 @@ def login_view(request):
         raise exceptions.AuthenticationFailed('wrong password')
 
     serialized_user = UserSerializer(user).data
-    print(",,,,,")
 
     access_token = generate_access_token(user)
-    print(">>>", access_token)
     refresh_token = generate_refresh_token(user)
-    print("<<<", refresh_token)
 
     response.set_cookie(key='refreshtoken', value=refresh_token, httponly=True)
     response.data = {

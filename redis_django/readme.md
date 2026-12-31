@@ -2,4 +2,4 @@
 
 - Install requirements.txt
 - Install Postgres
-- Intall redis
+- Install Redis

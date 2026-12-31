@@ -1,1 +1,1 @@
-## Modiificar Django Admin para Cambiar Modelo de Usuario
+## Modificar Django Admin para Cambiar Modelo de Usuario

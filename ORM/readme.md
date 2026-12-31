@@ -1,6 +1,6 @@
 # ORM
 
-## HACER UNA INSERION 
+## HACER UNA INSERCION 
 ```
 t = Type()
 # #t = Type(name = "Test 1")

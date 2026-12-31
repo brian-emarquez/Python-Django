@@ -39,7 +39,7 @@ class UserProfile(AbstractBaseUser, PermissionsMixin):
     is_active = models.BooleanField(default=True)
     is_staff = models.BooleanField(default=False)
 
-    object = UserProfileManager()
+    objects = UserProfileManager()
 
     USERNAME_FIELD = 'email'
     REQUIRED_FIELDS = ['name']
@@ -53,7 +53,7 @@ class UserProfile(AbstractBaseUser, PermissionsMixin):
         return self.name
     
     """Obtener cadena de representando nestro usuario"""
-    def ___str__(self):
+    def __str__(self):
         return self.email
     
     

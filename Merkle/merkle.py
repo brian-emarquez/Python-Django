@@ -1,41 +1,52 @@
 #!/usr/bin/python3
-importar  hashlib , sistema
-    
-clase  MerkleTreeNode :
-    def  __init__ ( auto , valor ):
-        uno mismo izquierda  =  Ninguno
-        uno mismo derecho  =  ninguno
-        uno mismo valor  =  valor
-        uno mismo hashValue  =  hashlib . sha256 ( valor . codificar ( 'utf-8' )). resumen hexadecimal ()
-    
-def  buildTree ( hojas , f ):
-    nodos  = []
-    para  i  en  hojas :
-        nodos _ agregar ( MerkleTreeNode ( i ))
+"""Construye un arbol de Merkle.
 
-    mientras que  len ( nodos ) ! = 1 :
-        temperatura  = []
-        para  i  en el  rango ( 0 , len ( nodos ), 2 ):
-            nodo1  =  nodos [ i ]
-            si  i + 1  <  len ( nodos ):
-                nodo2  =  nodos [ i + 1 ]
-            más :
-                temperatura _ agregar ( nodos [ i ])
-                romper
-            F. _ write ( "Left child:" +  node1 . value  +  "| Hash:"  +  node1 . hashValue  + " \n " )
-            F. _ write ( "Hijo derecho:" +  nodo2 . valor  +  "| Hash:"  +  nodo2 . hashValue  + " \n " )
-            concatenatedHash  =  node1 . valor hash + nodo2  . valor hash 
-            padre  =  MerkleTreeNode ( concatenatedHash )
-            padre _ izquierda  =  nodo1
-            padre _ derecha  =  nodo2
-            F. _ write ( "Parent(concatenación de " +  node1 . value  +  " y "  +  node2 . value  +  ") : "  + parent . value  +  " | Hash : "  +  parent . hashValue  + " \n " )
-            temperatura _ agregar ( padre )
-        nodos  =  temperatura 
-     nodos de retorno [ 0 ]
+Uso: python merkle.py "[a,b,c,d]"
+El resultado se escribe en el archivo merkle.tree
+"""
+import hashlib
+import sys
 
-cadena de entrada  =  sys . arg [ 1 ]
-hojasCadena  =  cadenaEntrada [ 1 : largo ( CadenaEntrada ) - 1 ]
-hojas  =  cadenahojas . dividir ( "," )
-f  =  abierto ( "merkle.tree" , "w" )
-root  =  buildTree ( hojas , f )
-F. _ cerrar ()
+
+class MerkleTreeNode:
+    def __init__(self, value):
+        self.left = None
+        self.right = None
+        self.value = value
+        self.hashValue = hashlib.sha256(value.encode('utf-8')).hexdigest()
+
+
+def buildTree(leaves, f):
+    nodes = []
+    for i in leaves:
+        nodes.append(MerkleTreeNode(i))
+
+    while len(nodes) != 1:
+        temp = []
+        for i in range(0, len(nodes), 2):
+            node1 = nodes[i]
+            if i + 1 < len(nodes):
+                node2 = nodes[i + 1]
+            else:
+                temp.append(nodes[i])
+                break
+            f.write("Left child: " + node1.value + " | Hash: " + node1.hashValue + "\n")
+            f.write("Right child: " + node2.value + " | Hash: " + node2.hashValue + "\n")
+            concatenatedHash = node1.hashValue + node2.hashValue
+            parent = MerkleTreeNode(concatenatedHash)
+            parent.left = node1
+            parent.right = node2
+            f.write("Parent (concatenation of " + node1.value + " and " + node2.value + "): " + parent.value + " | Hash: " + parent.hashValue + "\n")
+            temp.append(parent)
+        nodes = temp
+    return nodes[0]
+
+
+if __name__ == '__main__':
+    if len(sys.argv) != 2 or len(sys.argv[1]) < 3:
+        sys.exit('Uso: python merkle.py "[a,b,c,d]"')
+    inputString = sys.argv[1]
+    leavesString = inputString[1:-1]
+    leaves = leavesString.split(",")
+    with open("merkle.tree", "w", encoding="utf-8") as f:
+        root = buildTree(leaves, f)

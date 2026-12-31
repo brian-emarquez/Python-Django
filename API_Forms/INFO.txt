@@ -5,4 +5,4 @@ Se Incluyeron lo siguintes Archivos:
 
 * user name db: desconprimir base de datos
 mariadb
-23Otr654-..
+<tu_password>
