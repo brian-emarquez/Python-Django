@@ -23,7 +23,7 @@ def saludo (request): # primera vista
     ahora=datetime.datetime.now()
 
     # CARGADORES DE PLANTILLA
-    #doc_externo = open("C:/Users/brian/Documents/Python-Django/PlantillasIV/template/myTemplate.html")
+    #doc_externo = open(os.path.join(settings.BASE_DIR, 'template', 'myTemplate.html'), encoding='utf-8')
     #plt = Template(doc_externo.read())
     #doc_externo.close()
 
@@ -48,7 +48,7 @@ def dameFecha(request):
     Fecha y Hora Actuales: %s
 
     </h2>
-    </boddy>
+    </body>
     </html>""" % fecha_actual
 
     return HttpResponse(documento)

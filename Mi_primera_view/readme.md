@@ -13,5 +13,5 @@ _Modelo Vista Template_
 ```
 M = Modelo (Base de Datos)
 V = Vista (Funciones)
-C = Templates (Pantallas)
+T = Template (Pantallas)
 ```

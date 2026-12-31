@@ -51,7 +51,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'Implementando_decoradores.urls'
+ROOT_URLCONF = 'ListView_II_Vistas_basadas_en_clases.urls'
 
 TEMPLATES = [
     {
@@ -69,7 +69,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'Implementando_decoradores.wsgi.application'
+WSGI_APPLICATION = 'ListView_II_Vistas_basadas_en_clases.wsgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/3.0/ref/settings/#databases

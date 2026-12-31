@@ -1,11 +1,11 @@
 
 ## JWT
 
-[JWT](htts://coffeebytes.dev/django-rest-framework-y-jwt-para-autenticar-usuarios/)
+[JWT](https://coffeebytes.dev/django-rest-framework-y-jwt-para-autenticar-usuarios/)
 
 ## CURL
 
-```curl
+```bash
 curl --location --request POST 'http://127.0.0.1:8000/api/token/' \
 --header 'Content-Type: application/json' \
 --data-raw '{"username": "brian", "password": "brian"}'
@@ -14,7 +14,7 @@ curl --location --request POST 'http://127.0.0.1:8000/api/token/' \
 <table align="center">
   <tr>
     <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="../jwt2/images/postman.png" />
+      <img align="center" style="padding=0;" src="./images/postman.png" />
     </td>
   </tr>
 </table>
@@ -34,9 +34,9 @@ Link - [Pipenv(Entorno Virtual)](https://coffeebytes.dev/pipenv-el-administrador
 
 * Time
 
-Link - [Time](https://www.programiz.com/python-programming/time#:~:text=time(),the%20point%20where%20time%20begins).)
+Link - [Time](https://www.programiz.com/python-programming/time#:~:text=time(),the%20point%20where%20time%20begins)
 
 
 * Linux Comandos
 
-Links - [Comands Linux](https://coffeebytes.dev/comandos-de-linux-que-deberias-conocer-tercera-parte/)
+Links - [Comandos Linux](https://coffeebytes.dev/comandos-de-linux-que-deberias-conocer-tercera-parte/)

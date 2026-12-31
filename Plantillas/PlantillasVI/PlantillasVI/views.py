@@ -40,7 +40,7 @@ def dameFecha(request):
     Fecha y Hora Actuales: %s
 
     </h2>
-    </boddy>
+    </body>
     </html>""" % fecha_actual
 
     return HttpResponse(documento)
@@ -58,11 +58,11 @@ def calculaEdad(request, agno, edad):
 def cursoC(request):
 
     fecha_actual=datetime.datetime.now()
-    return render(request, "CursoC.html",{"dameFecha":fecha_actual})
+    return render(request, "cursoC.html",{"dameFecha":fecha_actual})
 
 def cursoCss(request):
 
     fecha_actual=datetime.datetime.now()
-    return render(request, "CursoCss.html",{"dameFecha":fecha_actual})
+    return render(request, "cursoCss.html",{"dameFecha":fecha_actual})
 
 

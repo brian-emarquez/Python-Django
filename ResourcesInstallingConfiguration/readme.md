@@ -30,7 +30,7 @@ INSTALLED_APPS = [
     
     # -----------: Redoc :---------------
     'coreapi', 
-    'drf_yasg',.
+    'drf_yasg',
     ...
     ...
 ]

@@ -40,7 +40,7 @@ def dameFecha(request):
     Fecha y Hora Actuales: %s
 
     </h2>
-    </boddy>
+    </body>
     </html>""" % fecha_actual
 
     return HttpResponse(documento)

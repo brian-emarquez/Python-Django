@@ -1,7 +1,6 @@
-## API Feed del perfil de perfil de usuario
+## API Feed del perfil de usuario
 
-- Crear nuevos Items para el ffed
+- Crear nuevos Items para el feed
 - Actualizar Items 
 - Borrar Items
-- Ver todos los usuario staus Update
-
+- Ver las actualizaciones de estado de todos los usuarios

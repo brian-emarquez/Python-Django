@@ -1,5 +1,5 @@
-from Templates_I.wsgi import * # importamos lo modulos de la carpeta wsgi.py
-from core.erp.model import *
+from Archivos_estaticos.wsgi import * # importamos lo modulos de la carpeta wsgi.py
+from core.erp.models import *
 
 # LISTAR
 

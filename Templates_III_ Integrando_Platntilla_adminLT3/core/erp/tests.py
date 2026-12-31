@@ -1,5 +1,5 @@
-from Templates_I.wsgi import * # importamos lo modulos de la carpeta wsgi.py
-from core.erp.model import *
+from Templates_Integrando_Platntilla_adminLT3.wsgi import * # importamos lo modulos de la carpeta wsgi.py
+from core.erp.models import *
 
 # LISTAR
 

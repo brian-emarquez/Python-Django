@@ -3,46 +3,46 @@
 <table align="center">
   <tr>
     <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="././images/rest.png" />
+      <img align="center" style="padding=0;" src="./images/rest.png" />
     </td>
   </tr>
 </table>
 
-## Comands
+## Commands
 
 *Use Freeze*
 
-```diff
+```bash
 pip freeze > requirements.txt
 ```
 
 *Use django*
 
-```diff
+```bash
 pip install django
 ```
 
 *Use djangorestframework*
 
-```diff
+```bash
 pip install djangorestframework
 ```
 
 *Use pygments*
 
-```diff
+```bash
 pip install pygments
 ```
 
 *Install PostgreSQL Linux*
 
-```diff
+```bash
 sudo apt install postgresql postgresql-contrib
 ```
 
-*Sheel Django*
+*Shell Django*
 
-```diff
+```bash
 python manage.py shell
 ```
 
@@ -64,7 +64,7 @@ class Person(models.Model):
     shirt_size = models.CharField(max_length=1, choices=SHIRT_SIZES)
 ```
 
-```diff
+```python
 from application.modeldemo.models import *
 from django.db import models
 p = Person(name="Fred Flintstone", shirt_size="L")
@@ -78,7 +78,13 @@ p.get_shirt_size_display()
 
 _Argumentos_
 
-<ol class="toc"><li><a href="#argumento-cascade">Argumento <code>CASCADE</code></a></li><li><a href="#argumento-protect">Argumento <code>PROTECT</code></a></li><li><a href="#argumento-restrict">Argumento <code>RESTRICT</code></a></li><li><a href="#argumento-set_null">Argumento <code>SET_NULL</code></a></li><li><a href="#argumento-set_default">Argumento <code>SET_DEFAULT</code></a></li><li><a href="#set-argumento"><code>SET()</code> Argumento</a></li><li><a href="#argumento-do_nothing">Argumento <code>DO_NOTHING</code></a></li></ol>
+- `CASCADE`
+- `PROTECT`
+- `RESTRICT`
+- `SET_NULL`
+- `SET_DEFAULT`
+- `SET()`
+- `DO_NOTHING`
 
 [Función del parámetro - Argumentos](https://www.delftstack.com/es/howto/django/django-on_delete-parameter/)
 
@@ -99,7 +105,7 @@ class Pizza(models.Model):
     toppings = models.ManyToManyField(Topping)
 ```
 
-[Many-to-one relationships](https://docs.djangoproject.com/en/4.0/topics/db/models/#many-to-many-relationships)
+[Many-to-many relationships](https://docs.djangoproject.com/en/4.0/topics/db/models/#many-to-many-relationships)
 
 [One-to-one relationships](https://docs.djangoproject.com/en/4.0/topics/db/models/#one-to-one-relationships)
 
@@ -114,7 +120,7 @@ Notice that we're using hyperlinked relations in this case with HyperlinkedModel
 
 ## WSL 
 
-```diff	
+```bash
 wsl --install -d ubuntu
 ```
 
@@ -124,11 +130,10 @@ wsl --install -d ubuntu
 ## PostgreSQL
 
 
-```diff	
+```bash
 sudo apt install postgresql postgresql-contrib
 ```
 
-_Tutorial PostgraSQL_
+_Tutorial PostgreSQL_
 
 Comience a usar la herramienta de línea de comandos de PostgreSQL - [PostgreSQL](https://www.cherryservers.com/blog/how-to-install-and-setup-postgresql-server-on-ubuntu-20-04)
-

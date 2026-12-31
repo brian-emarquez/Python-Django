@@ -32,7 +32,7 @@ SECRET_KEY = env.str('SECRET_KEY')
 #SECRET_KEY = 'django-insecure-!m55u0u^f4j0act0fot5vy$8ezj2%z&n6n!m&$)au1442hj-!('
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = env.str('DEBUG', default=False)
+DEBUG = env.bool('DEBUG', default=False)
 #DEBUG = True
 
 ALLOWED_HOSTS = env.list('ALLOWED_HOSTS', default=['*'])

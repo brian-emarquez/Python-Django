@@ -54,7 +54,7 @@ ROOT_URLCONF = 'PlantillasVI.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': ['C:/Users/brian/Documents/Python-Django/PlantillasVI/template'],
+        'DIRS': [os.path.join(BASE_DIR, 'template')],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

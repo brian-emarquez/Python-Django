@@ -28,7 +28,7 @@ class UserPerfilSerializer(serializers.ModelSerializer):
     def create(self, validated_data):
         """Crear y retornar nuevo usuario"""
 
-        user = models.UserProfile.objects.create_superuser(
+        user = models.UserProfile.objects.create_user(
             email=validated_data['email'],
             name=validated_data['name'],
             password=validated_data['password']
@@ -49,5 +49,5 @@ class ProfileFeedItemSerializer(serializers.ModelSerializer):
     
     class Meta:
         model = models.ProfileFeedItem
-        fields = ('id', 'user_profile', 'status_text', 'created_on')
-        extra_kwags = {'user_profile': {'read_only': True}}
+        fields = ('id', 'user_profile', 'status_text', 'create_on')
+        extra_kwargs = {'user_profile': {'read_only': True}}

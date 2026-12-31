@@ -24,7 +24,7 @@ env.read_env()
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = env.str('DEBUG', default=False)
+DEBUG = env.bool('DEBUG', default=False)
 
 ALLOWED_HOSTS = env.list('ALLOWED_HOSTS', default=['*'])
 
@@ -35,10 +35,8 @@ AUTH_USER_MODEL = 'accounts.User'
 
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = env.str('SECRET_KEY')
-REFRESH_TOKEN_SECRET = "hola"
+REFRESH_TOKEN_SECRET = env.str('REFRESH_TOKEN_SECRET', default=SECRET_KEY + '-refresh')
 
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
 
 
 
@@ -68,6 +66,7 @@ CORS_ORIGIN_WHITELIST = [
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
+    'corsheaders.middleware.CorsMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
     'django.contrib.auth.middleware.AuthenticationMiddleware',
@@ -182,7 +181,6 @@ MEDIA_URL = env.str('MEDIA_URL', default='/media/')
 MEDIA_ROOT = os.path.join(BASE_DIR, 'mediafiles')
 
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles/')
-STATICFILES_DIRS = [os.path.join(BASE_DIR, "static/")]
 
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media/')
 

@@ -1,4 +1,4 @@
-from config.wsgi import *
+from Creando_nuestro_primer_listado_en_django.wsgi import *
 from core.erp.models import *
 
 # LISTAR

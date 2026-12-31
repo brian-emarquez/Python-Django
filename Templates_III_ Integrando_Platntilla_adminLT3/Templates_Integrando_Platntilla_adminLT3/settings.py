@@ -60,7 +60,7 @@ ROOT_URLCONF = 'Templates_Integrando_Platntilla_adminLT3.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [os.path.join(BASE_DIR, 'TEMPLATES')], #ruta de los templates
+        'DIRS': [os.path.join(BASE_DIR, 'templates')], #ruta de los templates
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
